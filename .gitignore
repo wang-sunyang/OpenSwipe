@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependencies / build output
+node_modules/
+dist/
+build/
+*.log
+
+# Local environment
+.env
+.env.*
+*.local
+
+# Workspace-only artifacts
+.uploads/
+.screenshots/
+.trae-html-share-packages/
